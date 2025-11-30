@@ -1,0 +1,15 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos globales adicionales (Opcional) */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f7fafc; /* Color de fondo ligero */
+}
+
+/* Puedes añadir estilos para el sticky-nav si fuera necesario, 
+   pero la funcionalidad principal de sticky ya está en Navbar.jsx 
+   con la clase Tailwind 'sticky top-0'.
+*/
