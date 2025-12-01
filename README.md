@@ -1,77 +1,81 @@
-# 💳 CreditSmart: Aplicación Web Dinámica con React
+# CreditSmart: Aplicación Web Dinámica de Préstamos
+*(Nombre del Estudiante - Jhon Rivera) / (Materia - Ingeniería Web I)*
 
 ## Descripción del Proyecto
-CreditSmart es una aplicación web dinámica desarrollada con React JS para transformar un diseño estático en una herramienta funcional de simulación y solicitud de créditos. El proyecto implementa los conceptos de la programación orientada a componentes, manejo de estado con Hooks (`useState`), enrutamiento (`React Router`), y manipulación de datos con métodos de arrays (`.map()`, `.filter()`).
+
+CreditSmart es una aplicación web dinámica desarrollada con **React** y **Vite**, diseñada para simular y gestionar solicitudes de productos crediticios. Este proyecto cumple con los tres cambios principales de la **Actividad 2**, enfocándose en la gestión del estado, la reutilización de componentes y la manipulación de datos en tiempo real.
 
 ---
 
-## 🧑‍💻 Estudiante
+## Cumplimiento de Requisitos (Actividad 2)
 
-* **Nombre del Estudiante:** [Tu Nombre Completo Aquí]
-* **ID:** [Tu ID o Código Estudiantil Aquí]
+La aplicación implementa las siguientes funcionalidades dinámicas de acuerdo con el caso de estudio:
+
+### Inicio: Lista Dinámica de Créditos
+* Los productos crediticios deben venir de un **array de objetos**.
+* Se utiliza el método **`.map()`** para renderizar la lista completa de créditos.
+* El componente **`CreditCard.jsx`** es reutilizable.
+
+### Captura de Pantalla: Lista Dinámica
+![Captura de la página de Inicio y la lista de créditos cargada](img/homepagina.png)
+
+### Simulador: Búsqueda y Filtros Funcionales
+* Se implementa la **búsqueda por nombre en tiempo real**.
+* Se implementan filtros funcionales (ej., por Tasa de Interés).
+* Se muestra el mensaje **"No hay créditos disponibles"** si no hay resultados.
+
+### Captura de Pantalla: Simulador con Filtros
+![Captura de la página Simulador mostrando filtros activos y/o el mensaje "No hay créditos disponibles"](img/vercreditos.png)
+
+### Solicitar Crédito: Formulario Funcional
+* El formulario está **100% controlado** utilizando `useState`.
+* La **Cuota Mensual Estimada se calcula y actualiza dinámicamente**.
+* Se realizan **validaciones de campos en tiempo real**.
+* Tras el envío, se muestra un **mensaje de éxito** y el formulario se **limpia automáticamente**.
+
+### Captura de Pantalla: Formulario con Cálculo
+![Captura del Formulario mostrando el cálculo dinámico de la cuota y/o el mensaje de éxito](img/solicitarcredito.png)
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
-* **Framework:** React JS (Con Hooks)
-* **Build Tool:** Vite (Recomendado)
-* **Enrutamiento:** React Router DOM
-* **Estilos:** Tailwind CSS (Para un desarrollo rápido y responsive)
-* **Lenguaje:** JavaScript ES6+
+* React
+* Vite
+* React Router DOM
+* Tailwind CSS
 
 ---
 
-## 🚀 Instrucciones de Instalación y Ejecución
+## Instalación y Ejecución
 
-Sigue estos pasos para configurar y ejecutar el proyecto localmente:
+Para iniciar el proyecto en tu entorno local, sigue estos pasos:
 
 1.  **Clonar el Repositorio:**
     ```bash
-    git clone [https://docs.github.com/es/repositories/creating-and-managing-repositories/quickstart-for-repositories](https://docs.github.com/es/repositories/creating-and-managing-repositories/quickstart-for-repositories)
+    git clone [Tu URL del Repositorio Aquí]
     cd CreditSmart
     ```
-
 2.  **Instalar Dependencias:**
     ```bash
     npm install
     ```
-
-3.  **Ejecutar la Aplicación en Modo Desarrollo:**
+3.  **Ejecutar la Aplicación:**
     ```bash
     npm run dev
     ```
-    La aplicación se iniciará en `http://localhost:5173/` (o un puerto similar).
 
 ---
 
-## 💡 Funcionalidades Implementadas
+## Historial de Commits (8 Mínimo)
 
-* **Lista Dinámica de Créditos:** Renderizado con `.map()` y `CreditCard.jsx`.
-* **Búsqueda en Tiempo Real:** Filtra los créditos por nombre utilizando `useState` y `.filter()`.
-* **Filtros Dinámicos:** Permite ordenar por tasa de interés y filtrar por tasas mínimas.
-* **Formulario Controlado:** Implementado 100% con `useState` y validaciones en tiempo real (email, ID, montos).
-* **Cálculo de Cuota Mensual:** Se actualiza dinámicamente usando la fórmula de anualidad al cambiar monto o plazo.
-* **Navegación:** Uso de `React Router` con un `Navbar` **sticky** y resaltado del **enlace activo**.
+Este es el historial de desarrollo que documenta las fases de implementación:
 
----
-
-## 📸 Capturas de Pantalla / GIF
-
-[Insertar Captura de pantalla o GIF del Simulador/Página de Créditos]
-[Insertar Captura de pantalla o GIF de la Página del Formulario y el Cálculo de Cuota]
-
----
-
-## 📜 Historial de Commits (Mínimo 8 Commits)
-
-Los commits que se realizaron durante el desarrollo son los siguientes:
-
-1.  `feat: Configuración inicial de React con Vite y Tailwind`
-2.  `feat: Implementación de React Router y Navbar.jsx sticky`
-3.  `feat: Creación del archivo creditsData.js y componente CreditCard.jsx con props`
-4.  `feat: Desarrollo de CreditListPage con listado dinámico (.map)`
-5.  `feat: Búsqueda en tiempo real y filtros dinámicos implementados con .filter() y .sort()`
-6.  `feat: Creación de ApplicationFormPage e implementación de useState para control`
-7.  `feat: Validación en tiempo real y función de cálculo de cuota mensual`
-8.  `fix: Limpieza de formulario y mensaje de éxito tras submit`
+1.  `feat: Configuración inicial de la estructura de carpetas e implementación de React Router.`
+2.  `feat: Creación del archivo de datos 'creditsData.js' y el componente reutilizable 'CreditCard.jsx' con props.`
+3.  `feat: Desarrollo de HomePage.jsx y finalización del Navbar.jsx con funcionalidad sticky.`
+4.  `feat: Implementación de CreditListPage.jsx con listado dinámico de créditos utilizando el método .map().`
+5.  `feat: Adición de la funcionalidad de búsqueda en tiempo real y filtros dinámicos en CreditListPage.`
+6.  `feat: Creación del formulario 100% controlado e implementación de la función de cálculo dinámico de cuota mensual y validaciones.`
+7.  `fix: Implementación del mensaje de éxito tras el envío y limpieza automática del formulario (cumplimiento final de criterio).`
+8.  `docs: Actualización del README con las instrucciones de instalación y las capturas de pantalla finales.`
